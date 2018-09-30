@@ -1,0 +1,1 @@
+[Enunciado](https://github.com/biancacamargomachado/binaryTree/blob/master/enunciado.pdf)
